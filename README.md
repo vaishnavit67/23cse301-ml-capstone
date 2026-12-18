@@ -11,14 +11,16 @@
 An end-to-end Machine Learning Capstone Project uniting **all 22 algorithms** across three problem tracks: **Regression**, **Classification**, and **Clustering**. Features a production-ready, interactive **Streamlit Web Application** designed for live inference, model diagnosis, and comparative evaluation.
 
 ---
+**Live App:** [https://23cse301-ml-capstone-team-17-txq28wcdozvxa83e7cmtui2.streamlit.app/](https://23cse301-ml-capstone-team-17-txq28wcdozvxa83e7cmtui2.streamlit.app/)
+---
 
 ## 📌 Project Overview
 
 | Track | Problem Domain | Dataset | Target / Task | Total Algorithms | Top Performing Model |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| **1. Regression** | Bike Sharing Demand | UCI Bike Sharing (`hour.csv`) | `cnt` (Hourly Rentals) | **10 Models** | **Random Forest** ($R^2 = 0.9303$, $\text{RMSE} = 47.00$) |
-| **2. Classification** | Hotel Cancellation | INN Hotels Group (`INNHotelsGroup.csv`) | `booking_status` (Binary) | **10 Models** | **Random Forest** ($\text{Acc} = 90.03\%$, $\text{AUC} = 95.53\%$) |
-| **3. Clustering** | Spotify Audio Personas | Spotify Tracks (`spotify_tracks.csv`) | Unsupervised (9 Core Features) | **2 Models + Benchmarks** | **Agglomerative Complete** ($\text{Sil} = 0.5026$, $\pm 0.0060$) |
+| **1. Regression** | Bike Sharing Demand | UCI Bike Sharing (`hour.csv`) | `cnt` (Hourly Rentals) | **10 Models** | **Random Forest** (R² = 0.9303, RMSE = 46.99) |
+| **2. Classification** | Hotel Cancellation | INN Hotels Group (`INNHotelsGroup.csv`) | `booking_status` (Binary) | **10 Models** | **Random Forest** (Acc = 90.03%, AUC = 95.53%) |
+| **3. Clustering** | Spotify Audio Personas | Spotify Tracks (`spotify_tracks.csv`) | Unsupervised (9 Core Features) | **2 Models + Benchmarks** | **Agglomerative Complete** (Sil = 0.5026 ± 0.0060) |
 
 ---
 
@@ -63,19 +65,6 @@ Open your browser at `http://localhost:8501`.
 
 ---
 
-## 🌐 Public Deployment Guide
-
-This repository is optimized for one-click deployment on **Streamlit Community Cloud** or **Hugging Face Spaces**:
-
-### Deploying to Streamlit Community Cloud (Recommended):
-1. Fork or push this repository to your GitHub account (`https://github.com/vaishnavit67/23cse301-ml-capstone`).
-2. Log in to [share.streamlit.io](https://share.streamlit.io/) with your GitHub credentials.
-3. Click **"New App"**.
-4. Select your repository: `vaishnavit67/23cse301-ml-capstone` and branch: `main`.
-5. Set **Main file path** to: `app.py`.
-6. Click **"Deploy!"**. The app will automatically build from `requirements.txt` and launch with a public live URL.
-
----
 
 ## 1. Regression Track (10 Algorithms)
 
@@ -178,8 +167,3 @@ Uncover latent acoustic music archetypes from 9 continuous physical audio featur
 ```
 
 ---
-
-## 📜 Academic Integrity Citation
-
-In accordance with Section 8 of the 23CSE301 Capstone Guidelines:
-Generative AI tools were utilized as an assistive technology for code scaffolding, debugging, and UI structuring. All feature engineering, exploratory data analysis, algorithm choices, hyperparameter tuning experiments, metric evaluations, and analytical conclusions represent the verified work for the 23CSE301 Machine Learning Capstone.
